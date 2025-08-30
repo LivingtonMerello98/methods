@@ -1,0 +1,180 @@
+/*
+FILE DI UTILITY
+*/
+
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* dimensioni */
+.vh-100{
+    height: calc( 100vh - 57px);
+}
+
+/*scroll card viste*/
+.scroll-container-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+
+    .scroll-button {
+        width: 40px;
+        height: 40px;
+        border-radius: 10%;
+        border: 2px solid #0d6efd;       /* Bordo blu */
+        background-color: white;          /* Sfondo bianco */
+        color: #0d6efd;                   /* Freccia blu */
+        font-size: 1.2rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        transition: all 0.2s ease;
+    }
+
+
+    /* .scroll-button:hover {
+        background-color: #0b5ed7;
+    } */
+
+    .scroll-button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+    .scroll-container {
+        display: flex;
+        overflow-x: hidden;
+        gap: 1rem;
+        scroll-behavior: smooth;
+        width: 100%;
+        padding-bottom: 1rem;
+    }
+
+    .scroll-container .card {
+        flex: 0 0 auto;
+        min-width: 300px;
+}
+
+/*tenda clienti*/
+    #suggestions {
+        max-height: 200px;
+        overflow-y: auto;
+        width: calc(100% - 30px);
+        margin-top: 2px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    #suggestions a {
+        cursor: pointer;
+    }
+    #suggestions a:hover {
+        background-color: #f8f9fa;
+    }
+
+
+/* Accordion personalizzato */
+.custom-accordion .accordion-button {
+    font-size: 1.5rem; /* Dimensione h4 */
+    padding: 1rem 0;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: white;
+    color: inherit;
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: #dee2e6;
+}
+
+.custom-accordion .accordion-item {
+    background-color: white;
+    border: none;
+}
+
+
+.nav-link:hover {
+    background-color: #343a40;
+    border-radius: 4px;
+}
+
+
+.fixed-card {
+    width: 400px;         
+    height: 150px;        
+    flex-shrink: 0;       
+    overflow: hidden;     
+}
+
+.icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 10;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+
+/* sidebar */
+.sidebar-collapsed {
+    width: 120px !important;
+}
+
+.sidebar-collapsed .nav-link span {
+    display: none;
+}
+
+.sidebar-collapsed .nav-link {
+    justify-content: center !important;
+}
+
+.sidebar-collapsed i {
+    margin-right: 0 !important;
+}
+
+
+/* accordion */
+
+.accordion-button::after {
+  display: none !important;
+}
+
+.chevron-icon {
+  transition: transform 0.3s ease;
+  margin-left: 1.5rem;
+}
+
+.accordion-button:not(.collapsed) .chevron-icon {
+  transform: rotate(180deg);
+}
+
+
+/* Cambia il colore del testo delle tab */
+.nav-tabs .nav-link {
+    color: green !important;
+}
+
+/* Mantiene il colore verde anche all'hover e al focus */
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link:focus {
+    color: green !important;
+    background-color: #ffffff;
+}
+
+/* Se vuoi anche la tab attiva in verde */
+.nav-tabs .nav-link.active {
+    color: green !important;
+    background-color: #e6f4e6; /* opzionale: sfondo leggermente verde */
+    border-color: green;
+}
